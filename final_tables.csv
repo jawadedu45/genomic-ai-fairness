@@ -1,0 +1,14 @@
+Metric,Value
+Genetic distance from EUR (AFR),0.1573
+Genetic distance from EUR (SAS),0.0751
+AFR-specific variant effect score (avg),1.0948
+EUR-specific variant effect score (avg),1.0899
+SAS-specific variant effect score (avg),0.7951
+AFR vs EUR disparity p-value,0.9214
+SAS vs EUR disparity p-value,0.0783
+Distance vs effect correlation (AFR),-0.009
+Distance vs effect correlation (SAS),-0.0141
+SAS held-out effect (before fine-tuning),0.1815
+SAS held-out effect (after fine-tuning),0.0059
+EUR control effect (before fine-tuning),0.2625
+EUR control effect (after fine-tuning),0.0065
